@@ -1,2 +1,2 @@
 # Sport-Friends
-Projeto TCC - Desenvolvimento de Sistemas
+Projeto TCC - Sistemas de Informação
